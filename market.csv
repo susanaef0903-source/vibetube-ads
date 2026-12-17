@@ -1,0 +1,6 @@
+daypart,auctions,avg_competitor_cpm,market_p90_cpm,win_rate_pct
+primetime,11375000,9.37,9.75,0.0
+afternoon,6825000,8.36,8.71,0.0
+lunch,6825000,4.12,4.32,0.0
+morning,11375000,2.28,2.42,93.3
+late_night,18200000,0.76,0.85,100.0
